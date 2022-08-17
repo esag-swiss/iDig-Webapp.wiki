@@ -4,12 +4,12 @@
 
 - Reset des champs à afficher dans le tableau (Trench>Identifiant>Titre) lors de changement de type. voir les possibilité de customisation utilisateur (cookies? fichier json? dans préférences?)
 
-- Colonne "menu" de gauche flottante
+- **OK** Colonne "menu" de gauche 'sticky' : fait avec <div class="sticky-top">
 - Seuls les champs du fichier préférences sont affichés, quid des autres ? Prévoir celui de UUID ? Le champ Attachments (aka RelationIncludesUUID) a déjà été ajouté en prévision de l'affichage des images.
 
-- Afficher par défaut les colonnes Trench>Identifiant>Titre, le Type est superflue.
-- Ordre des colonnes modulable avec un drag & drop.
-- Largeur du tableau non contrainte.
+- **OK** Afficher par défaut les colonnes Trench>Identifiant>Titre, le Type est superflue. 
+- Ordre des colonnes modulable avec un drag & drop. 
+- **OK **Largeur du tableau non contrainte. : fait avec <div id="app" class="container-fluid"></div>
 - Ajouter fenêtre de détails sur un clic.
 - Éventuellement tronquer les champs multilignes (l'intégralité pour être consultée par clic)
 - Aligner le texte des cellules en haut.

@@ -11,7 +11,7 @@
 - Ordre des colonnes modulable avec un drag & drop. 
 - **OK** Largeur du tableau non contrainte. : fait avec <div id="app" class="container-fluid"></div>
 - Ajouter fenêtre de détails sur un clic.
-- Éventuellement tronquer les champs multilignes (l'intégralité pour être consultée par clic)
+- Éventuellement tronquer les champs multilignes (l'intégralité peut être consultée par clic)
 - Aligner le texte des cellules en haut.
 
 

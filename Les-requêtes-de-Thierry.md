@@ -18,6 +18,26 @@
 - test only labels not label
 - scrole R n L
 - croix pour virer les colonnes
+
+- garder les colonnes en mémoire et les reseter 
+
+- largeur reglable
+
+- recherche ciblé comme iDig
+- interdire edit on IUUD
+
+- add automatedfields optionalautomatedfields
+
+- faire des belles fiches
+
+- comptage par contextes
+
+- calendrier
+
+
+
+
+
  
 
 

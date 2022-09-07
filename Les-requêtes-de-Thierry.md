@@ -10,7 +10,7 @@
 - **OK** Afficher par défaut les colonnes Trench>Identifiant>Titre, le Type est superflue. 
 - Ordre des colonnes modulable avec un drag & drop. 
 - **OK** Largeur du tableau non contrainte. : fait avec div id="app" class="container-fluid"
-- Ajouter fenêtre de détails sur un clic.
+- **OK** Ajouter fenêtre de détails sur un clic.
 - **OK** Éventuellement tronquer les champs multilignes (l'intégralité peut être consultée par clic)
 - **OK** Aligner le texte des cellules en haut.
 

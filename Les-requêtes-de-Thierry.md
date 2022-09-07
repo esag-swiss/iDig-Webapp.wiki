@@ -14,5 +14,11 @@
 - **OK** Éventuellement tronquer les champs multilignes (l'intégralité peut être consultée par clic)
 - **OK** Aligner le texte des cellules en haut.
 
+-idig-server thumbnail on the fly
+- test only labels not label
+- scrole R n L
+- croix pour virer les colonnes
+ 
+
 
 

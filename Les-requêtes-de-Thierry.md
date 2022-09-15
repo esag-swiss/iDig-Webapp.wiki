@@ -14,25 +14,18 @@
 - **OK** Éventuellement tronquer les champs multilignes (l'intégralité peut être consultée par clic)
 - **OK** Aligner le texte des cellules en haut.
 
--idig-server thumbnail on the fly
-- test only labels not label
-- scrole R n L
-- croix pour virer les colonnes
+- Tester labels seulement (et pas label) pour l'affichage des champs
 
-- garder les colonnes en mémoire et les reseter 
+- Déroulement indépendant fénêtres droite et gauche
 
-- largeur reglable
+- Colonnes : croix pour les virer,  garder les colonnes en mémoire et les reseter, largeur reglable
 
-- recherche ciblé comme iDig
-- interdire edit on IUUD
+- Implémenter recherche ciblée comme iDig
+- Interdire l'édition sur IUUD
+- Faire une "belles fiche" modulable
+- Faire un tableau de comptage par contextes
 
-- add automatedfields optionalautomatedfields
 
-- faire des belles fiches
-
-- comptage par contextes
-
-- calendrier
 
 
 

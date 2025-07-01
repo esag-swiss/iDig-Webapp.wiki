@@ -1,6 +1,6 @@
 # 🏛️ iDig - Documentation des outils
 
-Bienvenue dans le Wiki du projet **iDig**, un écosystème numérique pour la documentation archéologique de terrain.
+Bienvenue dans le Wiki de l'écosystème numérique **iDig** pour la documentation archéologique de terrain.
 
 ## Composantes principales
 
@@ -10,8 +10,7 @@ Bienvenue dans le Wiki du projet **iDig**, un écosystème numérique pour la do
 
 ## Pour commencer
 
-- [Installation de la webapp](Installation-de-la-webapp.md)
+- [Installations de l'environnement](Installations.md)
 - [Utilisation sur iPad](Utilisation-sur-le-terrain.md)
-- [API iDig-server](API-iDig-server.md)
 
 🛠 En cas de bug ou de question, merci d’ouvrir une issue sur GitHub.

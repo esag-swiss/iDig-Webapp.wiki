@@ -10,7 +10,6 @@ Bienvenue dans le Wiki du projet **iDig**, un écosystème numérique pour la do
 
 ## Pour commencer
 
-- [Présentation des outils](Présentation-des-outils.md)
 - [Installation de la webapp](Installation-de-la-webapp.md)
 - [Utilisation sur iPad](Utilisation-sur-le-terrain.md)
 - [API iDig-server](API-iDig-server.md)

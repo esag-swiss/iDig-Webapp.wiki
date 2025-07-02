@@ -18,6 +18,18 @@ L'installation de iDig-webapp n'est pas nécessaire, car la dernière version de
 2. Installer les dépendances `npm install`
 3. Lancer avec `npm run dev` pour développement ou `npm run build` pour production
 
+# Installation de iDig sur iPad
+
+Vous devez disposer d’iOS 15 ou version ultérieure.
+
+- https://itunes.apple.com/us/app/idig-archaeology/id953353960?mt=8
+
+La version bêta d’iDig, compatible avec le code serveur, est disponible ici :
+
+- https://testflight.apple.com/join/vwPDeAwQ
+
+Sur la page http://idig.tips/ vous trouverez des vidéos explicatives et les ressources de base pour commencer à utiliser l’application.
+
 # Installation de iDig-server
 
 ## Introduction
@@ -54,30 +66,6 @@ Naviguer dans le dossier idig-server et exécuter :
 go build
 ```
 
-## Configuration des projets avec preferences.json
-
-### Le fichier preferences.json
-
-Le fichier `preferences.json` définit la structure de votre projet archéologique. Ce fichier est automatiquement généré lors de l'installation de l'application iDig sur iPad et contient :
-
-- **Nom du projet** : identifiant unique utilisé par le serveur
-- **Structure des sondages** : définition des zones de fouille
-- **Types d'artefacts** : catégories d'objets à documenter
-- **Champs personnalisés** : attributs spécifiques à votre projet
-
-**Important :** Le nom du projet créé sur le serveur doit correspondre exactement au champ "project" défini dans le fichier `preferences.json` de l'application iPad.
-
-### Exemples de configuration
-
-Des exemples de fichiers `preferences.json` sont fournis avec l'installation de l'application iPad iDig. Ces exemples montrent comment configurer :
-
-- Les types d'éléments (Feature, Context, Object, Lot, etc.)
-- Les champs personnalisés
-- Les listes de vocabulaire contrôlé
-- Les paramètres de synchronisation
-
-Pour plus d'informations sur la configuration, consultez : https://www.idig.tips/
-
 ## Commandes iDig
 
 ### Créer un nouveau projet
@@ -97,8 +85,8 @@ Le nom doit correspondre exactement au champ "project" dans votre fichier `prefe
 
 ## Gestion des utilisateurs et des droits utilisateur
 
-Depuis mai 2023, iDig-server supporte les accès utilisateur en "lecture seule". Les droits des utilisateurs sont définis dans le fichier `users.txt` du serveur avec trois champs :
-`nomUtilisateur : motDePasseHashé : sondagesAutorisés`
+Les droits des utilisateurs sont définis dans le fichier `users.txt` du serveur avec trois champs :
+`nomUtilisateur : motDePasseHashé : secteursAutorisés`
 
 ### Description des champs :
 
@@ -150,4 +138,4 @@ Une fois le serveur configuré et démarré, il peut être utilisé avec :
 - **iDig-webapp** : Interface web pour la consultation et l'analyse des données
 - **Synchronisation** : Les données sont synchronisées en temps réel entre tous les clients connectés
 
-Le serveur expose également une API REST pour l'intégration avec d'autres outils d'analyse et de publication des données archéologiques.
+Le serveur expose également une API REST pour l'intégration avec l'application iDig, la Webapp ou d'autres outils qui d'analyse pourrait être développés.

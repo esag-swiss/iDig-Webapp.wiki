@@ -16,8 +16,7 @@ L'installation de iDig-webapp n'est pas nécessaire, car la dernière version de
 
 1. Cloner le dépôt GitHub
 2. Installer les dépendances `npm install`
-3. Configurer l'URL du iDig-server dans les paramètres
-4. Lancer avec `npm run dev` pour développement ou `npm run build` pour production
+3. Lancer avec `npm run dev` pour développement ou `npm run build` pour production
 
 # Installation de iDig-server
 

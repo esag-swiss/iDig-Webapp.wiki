@@ -75,10 +75,10 @@ Un exemple de base extrait de **PreferencesAGORA.json** :
 
 #### Clés globales
 
-- **version** : version du format de préférences (toujours 2).
+- **version** : version des préférences.
 - **project** : nom de votre projet (doit correspondre au serveur).
-
-- **autonumber** : incrémente automatiquement les nouveaux identifiants si `true`.
+- **maxdigits** : contrôle le nombre de chiffres affichés autour de la virgule dans l’éditeur de polygones. maxdigits=6.3 signifie 6 chiffres au maximum avant la virgule et 3 chiffres après (s'applique uniquement à iDid app).
+- **autonumber** : incrémente automatiquement les nouveaux identifiants, true par défaut (s'applique uniquement à iDid app).
 - **wgs84cpts** : liste d’au moins trois points de contrôle pour convertir les coordonnées locales en WGS84.
 
 #### Définition des types de documents (`types`)
@@ -94,12 +94,15 @@ Chaque `type` regroupe :
 Chaque entrée de `fields` décrit un attribut d’un document :
 
 - **field** : nom interne du champ.
-- **labels** : étiquettes affichées par langue.
+- **labels** : étiquettes affichées par langue (objet JSON). (Le format original déprécié des préférences utilisait uniquement les clés `label`/`plural` (qui n’acceptent qu’une seule chaîne). On vérifie d’abord la présence de `labels`, puis on revient sur `label`/`plural` si elles sont absentes, et enfin on utilise le nom du champ.)
 - **valuelist** : liste de valeurs (vide pour dynamique).
 - **multivalue** : autorise plusieurs sélections.
 - **multiline** : champ sur plusieurs lignes.
 - **multitype** : source diverse pour la liste de valeurs.
 - **tips** : Conseils ou descriptions pour le champ.
+- **number** : 'placeholder' n'est pas implémenté.
+- **mandatory** : 'placeholder' n'est pas implémenté.
+- **regexp** : 'placeholder' n'est pas implémenté.
 
 #### Principaux champs
 
@@ -180,7 +183,6 @@ Chaque projet peut activer ou ignorer ces champs selon ses besoins.
 
 # FAQ
 
-Les clés globales "maxdigits", “autonumber” sont-elles toujours utilisées ?
 Est-ce que les champs source et type doivent être indiqués dans préf ?
 Si le nom du champ est explicite, est il nécessaire de mettre des labels ?
 Les types “other” et “untyped” sont-ils indispensables?

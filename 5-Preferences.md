@@ -2,21 +2,12 @@
 
 ### Le fichier preferences.json
 
-Le fichier `preferences.json` définit la structure de votre projet archéologique. Ce fichier est automatiquement généré lors de l'installation de l'application iDig sur iPad et contient :
+Le fichier `preferences.json` définit la structure de votre projet archéologique. Ce fichier est automatiquement généré lors de l'installation de l'application iDig sur iPad avec un fichier préférence correspondant à celui des fouilles de l'Agora d'Athènes.
 
-- **Nom du projet** : identifiant unique utilisé par le serveur
-- **Structure des sondages** : définition des zones de fouille
-- **Types d'items** : catégories d'objets à documenter
-- **Champs personnalisés** : attributs spécifiques à votre projet
+D'autres exemples de fichiers `preferences.json` sont fournis lors de l'installation de l'application iPad iDig et permettent de comprendre la configuration des :
 
-**Important :** Le nom du projet créé sur le serveur doit correspondre exactement au champ "project" défini dans le fichier `preferences.json` de l'application iPad.
-
-### Exemples de configuration
-
-Des exemples de fichiers `preferences.json` sont fournis avec l'installation de l'application iPad iDig. Ces exemples montrent comment configurer :
-
-- Les types d'éléments (Feature, Context, Object, Lot, etc.)
-- Les champs personnalisés
+- types d'éléments (Feature, Context, Object, Lot, etc.)
+- champs commun 
 
 Pour plus d'informations sur la configuration, consultez : https://www.idig.tips/
 
@@ -85,9 +76,11 @@ Un exemple de base extrait de **PreferencesAGORA.json** :
 
 Chaque `type` regroupe :
 
-- **groups** : sections logiques d’affichage.
-- **relations** : L’objet “relations” dans chaque “type” permet de définir les relations privilégiées qui proposés dans l’app directement en bas à droite de l’item par un signe +.
+- **type** : nom du type.
 - **labels** / **plurals** : libellés singulier/pluriel par langue.
+- **groups** : sections logiques d’affichage au sein desquels sont définis les champs "fields" alloués au type d'item en question.
+- **relations** : L’objet “relations” permet de définir les relations privilégiées qui proposés dans l’app directement en bas à droite de l’item par un signe +.
+
 
 #### Définition des champs (`fields`)
 
